@@ -1,0 +1,1 @@
+Welcome to the hello-world wiki! This is going to be... Easy to explain. The master branch is the most updated one, the ___-edits branches are updated only for the ___ file (like, the readme-edits branch only updates the readme file). Simple!
